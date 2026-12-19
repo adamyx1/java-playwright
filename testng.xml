@@ -1,0 +1,26 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<!--
+FULL suite: every UI and API test.
+
+Run it with: mvn test
+In IntelliJ: right-click this file > Run
+
+Smoke tests only: mvn test -DsuiteXmlFile=testng-smoke.xml
+-->
+<suite name="DemoQA - Full Suite" verbose="1">
+
+    <test name="UI Tests">
+        <classes>
+            <class name="tests.ElementSectionTest"/>
+            <class name="tests.DownloadUploadTest"/>
+        </classes>
+    </test>
+
+    <test name="API Tests">
+        <classes>
+            <class name="api.ObjectsApiTest"/>
+        </classes>
+    </test>
+
+</suite>
+

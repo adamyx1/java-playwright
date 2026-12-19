@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Configuration status="WARN">
+
+    <Appenders>
+        <!-- 1. Show logs in the IntelliJ console -->
+        <Console name="Console" target="SYSTEM_OUT">
+            <PatternLayout pattern="%d{HH:mm:ss} %-5level [%c{1}] %msg%n"/>
+        </Console>
+
+        <!-- 2. Also save logs to logs/test.log -->
+        <File name="LogFile" fileName="logs/test.log" append="false">
+            <PatternLayout pattern="%d{yyyy-MM-dd HH:mm:ss} %-5level [%c{1}] %msg%n"/>
+        </File>
+    </Appenders>
+
+    <Loggers>
+        <!-- INFO = show INFO, WARN and ERROR. Change to DEBUG to see more. -->
+        <Root level="INFO">
+            <AppenderRef ref="Console"/>
+            <AppenderRef ref="LogFile"/>
+        </Root>
+    </Loggers>
+
+</Configuration>
+
